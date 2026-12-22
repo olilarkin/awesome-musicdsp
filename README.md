@@ -132,6 +132,7 @@ These are the software tools that I find useful in my audio programming.
 - [Webkit's Web Audio API](https://github.com/WebKit/WebKit/tree/main/Source/WebCore/Modules/webaudio) - This is the C++ code for WebKit's implementation of the Web Audio API, as used in Safari.
 - [Blink's Web Audio API](https://chromium.googlesource.com/chromium/blink/+/master/Source/modules/webaudio) - The same thing in Blink (Google chromium).
 - [Firefox's Web Audio API](https://searchfox.org/mozilla-central/source/dom/media/webaudio/) - And for Mozilla Firefox.
+- [webaudio-diagnostics-snippets](https://github.com/sunrain113/webaudio-diagnostics-snippets) - Zero-dependency MIT Web Audio API helpers for click-free exponential oscillator envelopes, discrete stereo L/R isolation, 20-250 Hz sub-bass sweeps, and A/V sync offset checks (companion to [SoundTestHQ](https://soundtesthq.com/)).
 
 ## Machine Learning
 - [GuitarML](https://github.com/GuitarML) - Very cool project building open source guitar fx/amp simulations using machine learning techniques.

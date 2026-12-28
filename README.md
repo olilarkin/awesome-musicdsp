@@ -106,6 +106,8 @@ These are the software tools that I find useful in my audio programming.
 - [Audio Programming Environment - APE](http://www.jthorborg.com/) - An audio plug-in that embeds a C++ JIT compiler which you can use to test your C++ DSP without leaving the DAW.
 - [OhMyZSH](https://ohmyz.sh/) - Make macOS terminal/iTerm2 nice and colorful
 
+- [CutHop Beat Detector](https://cuthop.com/beat-detector) - Free in-browser BPM and key detection for any song.
+
 ## Exemplary open source audio plug-in projects
 
 - [surge](https://github.com/surge-synthesizer/surge) - Surge was an excellent product which has been open sourced and is now being maintained and continually improved by the surge-synth team, with a new JUCE UI.

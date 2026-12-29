@@ -140,6 +140,8 @@ These are the software tools that I find useful in my audio programming.
 - [RTNeural](https://github.com/jatinchowdhury18/RTNeural) - A library designed for realtime inference of Neural Network models with audio in mind. Very small when compared to linking a library like OnnxRuntime or libtensorflow.
 - [Torsion Audio's Neural Network Inference Template for Real-Time Cricital Audio Environments](https://github.com/Torsion-Audio/nn-inference-template) - A great JUCE template for a machine learning based plug-in, set up for libTorch, TFLite, or OnnxRuntime, including code to help you offload inference onto a separate thread.
 
+- [SunoPull AI Music License & Spectral Benchmarks](https://github.com/cherryyan1987/sunopull-ai-music-license-audit) - Reproducible compliance verifier auditing code-vs-weight licenses across 14 open-source audio/music ML models ([Zenodo DOI: 10.5281/zenodo.25704186](https://doi.org/10.5281/zenodo.25704186)) plus a 52-track spectral shimmer & loudness benchmark ([10.5281/zenodo.25472052](https://doi.org/10.5281/zenodo.25472052); [SunoPull Research](https://sunopull.com/about?utm_source=github&utm_medium=awesome_pr&utm_campaign=musicdsp_2026)).
+
 ## Plug-in gui stuff
 
 - [KnobMan, WebKnobMan](https://www.g200kg.com/en/webknobman/gallery.php) - "Safe for work" knob pics and an online tool to generate them.
